@@ -1,16 +1,41 @@
-## Hi there 👋
+# Pradnya Kedar
 
-<!--
-**Pradnyaexe08/Pradnyaexe08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Engineering Student | Aspiring Developer | Tech Enthusiast**
 
-Here are some ideas to get you started:
+First-year Computer Engineering student at Vidyalankar Institute of Technology, Mumbai, passionate about programming, technology, and continuous learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- Currently learning C Programming and Python.
+- Exploring Data Structures and Algorithms.
+- Learning Git and GitHub.
+- Interested in Artificial Intelligence and problem-solving.
+- Working towards building practical and innovative projects.
+- Always open to learning, collaborating, and exploring new technologies.
+
+## Technical Skills
+
+- **Languages:** C, Python (Learning)
+- **Tools:** VS Code, Dev-C++, Git, GitHub
+- **Interests:** Artificial Intelligence, Software Development, Problem Solving.
+
+## GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Pradnyaexe08&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Pradnyaexe08&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Pradnyaexe08&theme=tokyonight&hide_border=true)
+
+## Profile Views
+
+![Profile Views](https://komarev.com/ghpvc/?username=Pradnyaexe08&color=blueviolet&style=flat)
+
+## Connect With Me
+
+- LinkedIn: YOUR_LINKEDIN_URL
+- GitHub: YOUR_GITHUB_URL
+
+---
+
+**"Consistency in learning, curiosity in thinking, and creativity in building."**
