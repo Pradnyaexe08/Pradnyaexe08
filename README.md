@@ -33,8 +33,8 @@ First-year Computer Engineering student at Vidyalankar Institute of Technology, 
 
 ## Connect With Me
 
-- LinkedIn: YOUR_LINKEDIN_URL
-- GitHub: YOUR_GITHUB_URL
+- LinkedIn:https://www.linkedin.com/in/pradnya-kedar-22aab3438
+
 
 ---
 
